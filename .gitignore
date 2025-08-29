@@ -1,0 +1,32 @@
+# Terraform state files
+*.tfstate
+*.tfstate.*
+
+# Crash log files
+crash.log
+
+# Exclude override files that are local-only
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# CLI configuration files
+.terraformrc
+terraform.rc
+
+# Terraform directory for modules and plugins
+.terraform/
+
+# Sensitive variable files (e.g., secrets.tfvars)
+*.tfvars
+*.tfvars.json
+
+# Backup files created by editors
+*.bak
+*.backup
+*~
+
+# OS generated files
+.DS_Store
+Thumbs.db
