@@ -3,7 +3,7 @@ variable "vpc_id" {
   type        = string
 }
 
-variable "subnet_cidr" {
+variable "cidr_block" {
   description = "CIDR block for the subnet"
   type        = string
 }
